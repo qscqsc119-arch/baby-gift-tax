@@ -254,67 +254,25 @@
   .ref-title strong { color: var(--ink); font-weight: 600; }
 
   /* ---------- 02 WHY ---------- */
-  .calc { margin-top: 6px; }
-  .calc-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 12px;
-    padding: 11px 0;
-    border-top: 1px solid var(--hairline);
-    font-size: 15px;
-    line-height: 1.5;
+  .infographic {
+    margin-top: 20px;
+    background: var(--surface);
+    border-radius: 24px;
+    padding: 12px;
   }
-  .calc-row .k { color: var(--body); min-width: 0; }
-  .calc-row .k small {
-    display: block;
-    margin-top: 1px;
-    font-size: 12.5px;
-    color: var(--muted);
-  }
-  .calc-row .v {
-    flex: 0 0 auto;
-    white-space: nowrap;
-    font-weight: 500;
-    color: var(--ink);
-  }
-  .calc-row.minus .v { font-weight: 400; color: var(--muted); }
-  .calc-row.result { border-top: 1px solid var(--hairline-strong); }
-  .calc-row.result .v { font-size: 19px; font-weight: 600; letter-spacing: -0.02em; }
-  .calc-row.last .v { color: var(--accent-ink); font-weight: 600; }
-
-  .bar { margin-top: 16px; }
-  .bar-cap { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
-  .bar-track {
-    display: flex;
-    height: 12px;
-    border-radius: 999px;
-    overflow: hidden;
-    background: var(--track);
-  }
-  .bar-seg { min-width: 0; }
-  .bar-seg.keep { background: var(--accent); flex: 1993 1 0; }
-  .bar-seg.discount { background: rgba(0, 122, 255, 0.22); flex: 275 1 0; }
-  .bar-legend {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 16px;
-    margin-top: 10px;
-    font-size: 12.5px;
-    line-height: 1.5;
-    color: var(--muted);
-  }
-  .bar-legend b { color: var(--ink); font-weight: 500; }
-  .bar-legend i {
-    display: inline-block;
-    width: 8px;
-    height: 8px;
-    margin-right: 6px;
-    border-radius: 50%;
-    vertical-align: 1px;
-  }
-  .bar-legend i.keep { background: var(--accent); }
-  .bar-legend i.discount { background: rgba(0, 122, 255, 0.22); }
+  .ig { display: block; width: 100%; height: auto; font-family: inherit; }
+  .ig text { letter-spacing: -0.015em; }
+  .ig-muted { font-size: 13px; font-weight: 500; fill: var(--muted); }
+  .ig-accent { font-size: 12.5px; font-weight: 600; fill: var(--accent-ink); }
+  .ig-strong { font-size: 13.5px; font-weight: 600; fill: var(--ink); }
+  .ig-body { font-size: 13.5px; font-weight: 500; fill: var(--body); }
+  .ig-big { font-size: 22px; font-weight: 600; fill: var(--ink); letter-spacing: -0.03em; }
+  .ig-sub { font-size: 12.5px; font-weight: 400; fill: var(--muted); }
+  .ig-chip-w { font-size: 12.5px; font-weight: 600; fill: #FFFFFF; letter-spacing: -0.01em; }
+  .ig-chip-b { font-size: 12.5px; font-weight: 600; fill: var(--accent-ink); letter-spacing: -0.01em; }
+  .ig-in-w { font-size: 12.5px; font-weight: 600; fill: #FFFFFF; }
+  .ig-in-ink { font-size: 11.5px; font-weight: 600; fill: var(--ink); }
+  .ig-badge { font-size: 20px; font-weight: 600; fill: #FFFFFF; letter-spacing: -0.02em; }
 
   .footnote {
     margin-top: 12px;
@@ -593,7 +551,7 @@
     <h2>10년 동안 세금 없이,<br>얼마까지 줄 수 있을까요?</h2>
     <p class="prose">
       아기한테 10년 동안 세금 없이 줄 수 있는 한도는 <strong>2,000만 원</strong>이에요.
-      그런데 매달 나눠서 주겠다고 미리 약속하고 신고하면, 이 한도 안에 <strong>268만 원을 더</strong> 넣을 수 있어요.
+      그런데 매달 적금처럼 넣겠다고 미리 약속하고 신고하면, 이 한도 안에 <strong>268만 원을 더</strong> 넣을 수 있어요.
     </p>
 
     <div class="compare">
@@ -604,7 +562,7 @@
         <p class="ccard-foot"><span>증여세</span><span class="zero">0원</span></p>
       </article>
       <article class="ccard win">
-        <p class="ccard-tag">매달 나눠 줄 때</p>
+        <p class="ccard-tag">매달 적금처럼 넣을 때</p>
         <p class="ccard-num">2,268<small>만 원</small></p>
         <p class="ccard-sub">유기정기금 · 월 18만 9천 원 × 10년</p>
         <p class="ccard-foot"><span>증여세 0원</span><span class="plus">+268만 원</span></p>
@@ -617,7 +575,7 @@
         <div class="tbl-row head">
           <span></span>
           <span class="v">한 번에</span>
-          <span class="v">매달 나눠서</span>
+          <span class="v">적금처럼</span>
         </div>
         <div class="tbl-row">
           <span class="k">실제로 보내는 돈</span>
@@ -653,44 +611,65 @@
     <p class="sec-label">02 <span>· 왜 268만 원이나 더 될까?</span></p>
     <h2>10년 뒤의 18만 9천 원은,<br>오늘의 18만 9천 원이 아니에요</h2>
     <p class="prose">
-      지금 당장 주는 2,000만 원과 10년에 걸쳐 조금씩 주는 돈은 물가와 이자 때문에 가치가 달라요.
-      국세청은 1년씩 늦게 주는 금액을 <strong>매년 연 3%씩 할인</strong>해서 오늘 가치로 계산해 줘요.
-      그래서 10년 동안 총 2,268만 원을 넣어도, 세금 계산에서는 <strong>약 1,993만 원</strong>으로 잡혀요.
+      나중에 받는 돈은 가치가 줄어드니까, 국세청이 한도를 <strong>268만 원 더 넓혀주는 거거든요</strong>.
+      1년씩 늦게 받는 금액을 <strong>매년 연 3%씩 할인</strong>해서 오늘 가치로 계산해 주기 때문에,
+      적금처럼 매달 넣어 10년 동안 총 2,268만 원을 채워도 세금 계산에서는 <strong>약 1,993만 원</strong>으로 잡혀요.
     </p>
 
-    <div class="panel">
-      <p class="panel-title"><strong>국세청이 2,268만 원을 계산하는 방법</strong></p>
-      <div class="calc">
-        <div class="calc-row">
-          <span class="k">10년간 아기에게 보내는 돈</span>
-          <span class="v">2,268만 원</span>
-        </div>
-        <div class="calc-row minus">
-          <span class="k">늦게 주는 만큼 연 3%씩 할인<small>10년 치를 오늘 가치로 바꾸면</small></span>
-          <span class="v">−275만 원</span>
-        </div>
-        <div class="calc-row result">
-          <span class="k">국세청 환산가액</span>
-          <span class="v">약 1,993만 원</span>
-        </div>
-        <div class="calc-row last">
-          <span class="k">10년 비과세 한도 2,000만 원</span>
-          <span class="v">한도 이하 · 세금 0원</span>
-        </div>
-      </div>
-
-      <div class="bar">
-        <p class="bar-cap">2,268만 원을 오늘 가치로 바꾸면</p>
-        <div class="bar-track" aria-hidden="true">
-          <div class="bar-seg keep"></div>
-          <div class="bar-seg discount"></div>
-        </div>
-        <div class="bar-legend">
-          <span><i class="keep"></i><b>국세청 인정 1,993만 원</b> — 세금 계산에 들어가요</span>
-          <span><i class="discount"></i><b>할인으로 빠진 275만 원</b> — 세금 계산에서 빠져요</span>
-        </div>
-      </div>
-    </div>
+    <figure class="infographic">
+      <!-- IG:START -->
+      <svg class="ig" viewBox="0 0 322 576" width="100%" role="img" aria-label="받는 시기별 가치와 국세청 인정 금액 도식: 1년 차 돈은 100% 그대로 인정되고 10년 차 돈은 약 77%로 줄어요. 실제 이체 총액 2,268만 원(2,000만 원 기본 + 268만 원 물가 할인 보너스)을 연 3%씩 할인하면 국세청 인정 금액은 1,993만 원으로 2,000만 원 비과세 한도 이하라 증여세는 0원이에요.">
+        <rect x="0" y="0" width="322" height="226" rx="22" fill="#FFFFFF"/>
+        <text x="16" y="30" class="ig-muted">받는 시기별 오늘 가치</text>
+        <text x="306" y="30" text-anchor="end" class="ig-accent">1년 늦을 때마다 −3%</text>
+        <rect x="16" y="46" width="116" height="24" rx="12" fill="#007AFF"/>
+        <text x="74" y="62.4" text-anchor="middle" class="ig-chip-w">100% 그대로 인정</text>
+        <rect x="248" y="46" width="58" height="24" rx="12" fill="#E8F1FF"/>
+        <text x="277" y="62.4" text-anchor="middle" class="ig-chip-b">약 77%</text>
+        <line x1="142" y1="55" x2="231" y2="60" stroke="#007AFF" stroke-opacity=".45" stroke-width="1.6" stroke-dasharray="1 5" stroke-linecap="round"/>
+        <path d="M230,55 L238,61 L229,63 Z" fill="#007AFF" fill-opacity=".55"/>
+        <line x1="16" y1="172" x2="306" y2="172" stroke="#E5E5EA" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M16,172 V83 Q16,78 21,78 H31 Q36,78 36,83 V172 Z" fill="#007AFF" fill-opacity="1.00"/>
+        <path d="M46,172 V85.7 Q46,80.7 51,80.7 H61 Q66,80.7 66,85.7 V172 Z" fill="#007AFF" fill-opacity="0.94"/>
+        <path d="M76,172 V88.4 Q76,83.4 81,83.4 H91 Q96,83.4 96,88.4 V172 Z" fill="#007AFF" fill-opacity="0.87"/>
+        <path d="M106,172 V91 Q106,86 111,86 H121 Q126,86 126,91 V172 Z" fill="#007AFF" fill-opacity="0.81"/>
+        <path d="M136,172 V93.5 Q136,88.5 141,88.5 H151 Q156,88.5 156,93.5 V172 Z" fill="#007AFF" fill-opacity="0.74"/>
+        <path d="M166,172 V95.9 Q166,90.9 171,90.9 H181 Q186,90.9 186,95.9 V172 Z" fill="#007AFF" fill-opacity="0.68"/>
+        <path d="M196,172 V98.3 Q196,93.3 201,93.3 H211 Q216,93.3 216,98.3 V172 Z" fill="#007AFF" fill-opacity="0.61"/>
+        <path d="M226,172 V100.6 Q226,95.6 231,95.6 H241 Q246,95.6 246,100.6 V172 Z" fill="#007AFF" fill-opacity="0.55"/>
+        <path d="M256,172 V102.8 Q256,97.8 261,97.8 H271 Q276,97.8 276,102.8 V172 Z" fill="#007AFF" fill-opacity="0.48"/>
+        <path d="M286,172 V105 Q286,100 291,100 H301 Q306,100 306,105 V172 Z" fill="#007AFF" fill-opacity="0.42"/>
+        <text x="16" y="192" class="ig-strong">1년 차</text>
+        <text x="306" y="192" text-anchor="end" class="ig-strong">10년 차</text>
+        <text x="16" y="211" class="ig-body">18만 9천 원</text>
+        <text x="306" y="211" text-anchor="end" class="ig-accent">오늘 가치로 약 14만 5천 원</text>
+        <rect x="0" y="236" width="322" height="336" rx="22" fill="#FFFFFF"/>
+        <text x="16" y="266" class="ig-muted">10년간 실제 이체 총액</text>
+        <text x="306" y="266" text-anchor="end" class="ig-big">2,268만 원</text>
+        <rect x="16" y="278" width="290" height="28" rx="14" fill="#5AC8FA"/>
+        <path d="M30,278 H271.7 V306 H30 Q16,306 16,292 Q16,278 30,278 Z" fill="#007AFF"/>
+        <text x="30" y="296.4" class="ig-in-w">2,000만 원</text>
+        <text x="288.9" y="296.0" text-anchor="middle" class="ig-in-ink">+268</text>
+        <text x="16" y="324" class="ig-sub">2,000만 원 기본</text>
+        <text x="306" y="324" text-anchor="end" class="ig-accent">+268만 원 물가 할인 보너스</text>
+        <line x1="161" y1="336" x2="161" y2="375" stroke="#D2D2D7" stroke-width="2"/>
+        <path d="M154,373 L161,384 L168,373 Z" fill="#D2D2D7"/>
+        <rect x="75" y="344" width="172" height="27" rx="13.5" fill="#F5F5F7"/>
+        <text x="161" y="362" text-anchor="middle" class="ig-accent">연 3%씩 할인 · 275만 원 빠짐</text>
+        <text x="16" y="398" class="ig-muted">국세청이 인정하는 금액</text>
+        <text x="306" y="398" text-anchor="end" class="ig-big">1,993만 원</text>
+        <rect x="16" y="410" width="290" height="28" rx="14" fill="#E5E5EA"/>
+        <rect x="16" y="410" width="289" height="28" rx="14" fill="#007AFF"/>
+        <text x="30" y="428.4" class="ig-in-w">1,993만 원</text>
+        <text x="16" y="458" class="ig-sub">비과세 한도 2,000만 원</text>
+        <text x="306" y="458" text-anchor="end" class="ig-accent">7만 원 여유 · 한도 이하</text>
+        <line x1="161" y1="470" x2="161" y2="493" stroke="#D2D2D7" stroke-width="2"/>
+        <path d="M154,491 L161,502 L168,491 Z" fill="#D2D2D7"/>
+        <rect x="16" y="508" width="290" height="52" rx="16" fill="#007AFF"/>
+        <text x="161" y="541" text-anchor="middle" class="ig-badge">증여세 0원!</text>
+      </svg>
+      <!-- IG:END -->
+    </figure>
 
     <p class="footnote">
       예를 들어 10년 차에 받는 18만 9천 원은 3%씩 9번 할인돼, 오늘 가치로 <strong>약 14만 5천 원</strong>이 돼요.
